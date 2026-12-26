@@ -5,11 +5,90 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
- <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="about" class="logo">Bhanu Pratap</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="section container">
+      <div class="about-wrapper">
+        <img src="images/profile.jpg" alt="Portrait photo of BPP" class="profile-img">
+        <div class="about-content">
+          <h1>Hi, I'm Bhanu Pratap Patkar</h1>
+          <p>I'm a Full Stack Developer specializing in JavaScript, React, Next.js,
+            Node.js, Express, and MongoDB. I focus on building clean, modular web
+            applications and strengthening my core computer science fundamentals
+            through consistent daily practice</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>SocialSphere</h3>
+          <p>
+            A full-stack social media platform built with TypeScript, Next.js,
+            Node.js, Redis, and Socket.IO, deployed on AWS EC2 with Docker and Nginx.
+          </p>
+          <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+            Live
+          </a>
+        </article>
+
+        <article class="project-card">
+          <h3>Constitution of DSA Patterns</h3>
+          <p>
+            A structured learning tool that organizes 150+ algorithmic problems into
+            a repeatable 4-step pattern identification framework.
+          </p>
+          <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+            Live 
+          </a>
+        </article>
+
+        <article class="project-card">
+          <h3>DevConnect</h3>
+          <p>
+            A full-stack MERN web application designed for developer networking and
+            collaboration, featuring REST APIs and responsive UI components.
+          </p>
+          <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+            Live 
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p class="contact-text">
+        Want to collaborate or discuss a full-stack opportunity? Feel free to reach out. </p>
+      <div class="contact-links">
+        <a href="mailto:bppatkar.dev@gmail.com">bppatkar.dev@gmail.com</a>
+        <a href="https://www.linkedin.com/in/bppatkar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Bppatkar" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Bhanu Pratap Patkar. Buit with semantic HTML &amp; CSS.</p>
+  </footer>
 </body>
 
 </html>
